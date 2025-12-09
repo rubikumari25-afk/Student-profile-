@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Feedback</title>
+</head>
+<body>
+    <header>
+        <h1>Submit Feedback</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Profile.html">Profile</a></li>
+            <li><a href="Courses.html">Courses</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form>
+            <label for="name">Your Name</label><br>
+            <input type="text" id="name" placeholder="Enter you name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+            <label>Feedback Type:</label><br>
+            <input type="radio" id="general" name="type" value="general">
+            <label for="general"> Grneral</label><br>
+            <input type="radio" id="bug" name="type" value="bug">
+            <label for="bug">Report a problem</label><br>
+            <input type="radio" id="suggestion" name="type" value="suggestion">
+            <label for="suggestion">suggestion</label><br><br>
+
+            <label for="rating">Rate Us:</label><br>
+            <select id="rating" name="rating">
+                <option value="5">Excellent</option>
+                <option value="4">Very Good</option>
+                <option value="3">Good</option>
+                <option value="2">Average</option>
+                <option value="1">Poor</option>
+            </select><br><br>
+
+            <label for="message">Your Feedback:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" placeholder="write your Feedback here..."></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rubi kumari. All right reserved.</p>
+    </footer>
+</body>
+</html>
+
+<style>
+    form{
+        max-width: 400px;
+        margin: 29px auto;
+        padding: 20px;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label{
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+    }
+
+    input, textarea, select{
+        width: 100px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    button{
+        display: block;
+        width: auto;
+        background-color: green;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+</style>
